@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    background-color: #F2EDEB;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2, h3 {
+    font-family: "Fragment Mono", monospace;
+    color: #F05365;
+
+}
+
+h2 {
+    margin: 1rem 1rem 0.25rem;
+}
+
+table {
+    margin: 2rem;
+    font-family: "Courier Prime", monospace;
+    color: #925E78;
+}
+
+table a {
+    color: #BD93BD;
+}
+
+table a:hover {
+    color: #FABC2A;
+    text-shadow:  0rem 0.0625rem #925E78;
+}
+
+td {
+    padding: 0.25rem;
+}
+
+.contact-type {
+    text-align: right;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    font-family: "Iosevka Charon", monospace;
+    text-decoration: none;
+}
+
+nav ul li {
+    background-color: #BD93BD;
+    list-style-type: none;
+    padding: 0.75rem 1rem;
+    margin: 1rem;
+    box-shadow: 0rem 0.25rem #925E78;
+    border-radius: 0.75rem;
+    text-shadow: 0.125rem 0.125rem #925E78;
+}
+
+nav ul a {
+    color:  #FABC2A;
+    text-decoration: none;
+}
+
+
+/*
+STYLE GUIDE
+
+#dustyLavender {
+    background-color: #925E78;
+}
+
+#lilac {
+    background-color: #BD93BD;
+}
+
+#parchment {
+    background-color: #F2EDEB;
+}
+
+#bubblegumPink {
+    background-color: #F05365;
+}
+
+#amberFlame {
+    background-color: #FABC2A;
+}
+
+.iosevka {
+    font-family: "Iosevka Charon", monospace;
+}
+
+.courier {
+    font-family: "Courier Prime", monospace;
+}
+
+.fragment {
+    font-family: "Fragment Mono", monospace;
+}
+*/

@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 30px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+h1, h2 {
+    font-family: "Fragment Mono Bold", monospace;
+    font-weight: bold;
+}
+
+#fonts h3 {
+    text-decoration: underline;
+    font-size: 19px;
+}
+
+#text h3 {
+    font-family: "Fragment Mono Bold", monospace;
+}
+
+#text ul {
+    font-family: "Iosevka Charon", monospace;
+}
+
+section {
+    margin: 30px auto;
+}
+
+div {
+    border: 1px solid black;
+    padding: 20px;
+    margin: 15px;
+    max-width: 500px;
+    height: 
+}
+
+#colours p{
+    font-family: "Courier Prime";
+    display: inline-block;
+    padding: 25px;
+    margin: 10px;
+    min-width: 200px;
+    max-width: 250px;
+    text-align: center;
+    min-height: 100px;
+    line-height: 30px;
+    font-size: large;
+}
+
+#dustyLavender {
+    background-color: #925E78;
+}
+
+#lilac {
+    background-color: #BD93BD;
+}
+
+#parchment {
+    background-color: #F2EDEB;
+}
+
+#bubblegumPink {
+    background-color: #F05365;
+}
+
+#amberFlame {
+    background-color: #FABC2A;
+}
+
+.iosevka {
+    font-family: "Iosevka Charon", monospace;
+}
+
+.courier {
+    font-family: "Courier Prime", monospace;
+}
+
+.fragment {
+    font-family: "Fragment Mono", monospace;
+}

@@ -7,18 +7,22 @@ html {
     background-color: #F2EDEB;
 }
 
-#portfolio {
-    padding: 2rem;
-}
-
-#portfolio h1, #portfolio h2 {
+header h1, header h2 {
     margin: 1rem;
 }
 
-#bio, #portfolio {
+#bio, #portfolio, #contact {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 1.5rem;
+}
+
+#details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
 }
 
 #projects {
@@ -41,10 +45,15 @@ html {
     margin: 1.5rem auto;
 }
 
+#intro {
+    margin-bottom: -2rem;
+}
+
 h1, h2, h3 {
     font-family: "Fragment Mono", monospace;
     color: #F05365;
     margin: 0.25rem 0;
+    text-align: center;
 }
 
 p {
@@ -54,7 +63,29 @@ p {
     text-align: center;
 }
 
+table {
+    font-family: "Courier Prime", monospace;
+    color: #925E78;
+}
+
+table a {
+    color: #BD93BD;
+}
+
+table a:hover {
+    color: #FABC2A;
+}
+
+td {
+    padding: 0.25rem;
+}
+
+.contact-type {
+    text-align: right;
+}
+
 nav ul {
+    all: initial;  /*note to self: always use this to reset the distance offset by the list elements default CSS properties*/
     display: flex;
     justify-content: center;
     font-family: "Iosevka Charon", monospace;
@@ -65,16 +96,78 @@ nav ul li {
     background-color: #BD93BD;
     list-style-type: none;
     padding: 0.75rem 1rem;
-    margin: 1rem;
+    margin: 3rem 1rem 1rem;
     box-shadow: 0rem 0.25rem #925E78;
     border-radius: 0.75rem;
-    text-shadow: 0.125rem 0.125rem #925E78;
+    min-width: 8rem;
+    text-align: center;
+    font-weight: bold;
 }
 
 nav ul a {
-    color:  #FABC2A;
+    color: #FABC2A;
     text-decoration: none;
+    text-shadow: 0rem 0.0625rem #925E78;
 }
+
+nav ul li:hover {
+    background-color: #FABC2A;
+    color: #F05365;
+}
+
+nav ul li:active {
+    box-shadow: none;
+    position: relative;
+    top: 0.25rem;
+}
+
+/*tablet view*/
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .projects div {
+        min-width: 45%;
+    }
+
+    #portfolio {
+        margin-bottom: -1.5rem;
+    }
+
+} 
+
+/*smartphone view*/
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+
+    #intro {
+        margin-bottom: 1rem;
+    }
+
+    #details {
+        margin-bottom: 1.5rem;
+    }
+
+    #portfolio {
+        margin-bottom: -1.5rem;
+    }
+
+    #projects {
+        flex-direction: column;
+        margin-bottom: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 0.5rem;
+        width: 70%;
+    }
+
+}
+
 
 
 /*

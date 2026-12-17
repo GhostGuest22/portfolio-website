@@ -63,6 +63,11 @@ p {
     text-align: center;
 }
 
+.song {
+    margin-left: 4rem;
+    text-align: left;
+}
+
 table {
     font-family: "Courier Prime", monospace;
     color: #925E78;
